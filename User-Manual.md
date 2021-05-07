@@ -1,5 +1,3 @@
-# User Manual
-
 ## Installation.
 
 Download and run the appropriate installer from https://github.com/Viido/WarriorSim-Classic/releases
